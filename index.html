@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080713">
+<title>Ayaan × Manahil | Secret 2027</title>
+<style>
+:root{--gold:#d9b66f;--pink:#ff8fb8;--ink:#080713;--muted:#c8bfd0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 5%,#25203d 0,#100e20 38%,#070610 78%);color:#fff;font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(#e8d6b2 1px,transparent 1px),radial-gradient(#e8d6b2 1px,transparent 1px);background-size:83px 83px,127px 127px;background-position:0 0,41px 59px;z-index:-1}
+.wrap{width:min(100% - 28px,470px);margin:auto;padding:24px 0 55px}
+.top{text-align:center;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;margin:8px 0 22px}
+h1{font-size:clamp(29px,8vw,43px);font-weight:normal;text-align:center;line-height:1.15;margin:8px 0;color:#f7e9cf}
+h1 span{color:var(--pink);font-style:italic}.sub{text-align:center;color:#d5c9d5;font:12px Arial,sans-serif;letter-spacing:1.5px;margin:10px 0 25px}
+.card{position:relative;border:1px solid rgba(217,182,111,.65);border-radius:17px;background:linear-gradient(160deg,rgba(31,26,48,.94),rgba(9,8,20,.96));box-shadow:0 12px 45px #0008,inset 0 0 25px #e9c77b0b;padding:20px 17px;margin:17px 0;overflow:hidden}
+.card:after{content:"✦";position:absolute;right:15px;top:9px;color:#d9b66f55;font-size:18px}
+.kicker{font:9px Arial,sans-serif;letter-spacing:2px;color:var(--gold);text-transform:uppercase;text-align:center;margin-bottom:12px}
+h2{font-weight:normal;text-align:center;font-size:22px;margin:5px 0 12px;color:#f7e8d5}
+p{color:#d7cedd;font-size:14px;line-height:1.65;text-align:center;margin:8px 0}
+button,.btn{border:1px solid var(--gold);background:linear-gradient(100deg,#b78b42,#f0d18b);color:#19111a;border-radius:30px;padding:11px 17px;font-weight:bold;letter-spacing:.4px;cursor:pointer;font-size:12px}
+button:active{transform:scale(.98)}button.secondary{background:transparent;color:#f3dba7;border-color:#8d754c}
+.center{text-align:center}.small{font:10px Arial,sans-serif;color:#a99eaf;line-height:1.5}
+.heartbox{height:205px;display:grid;place-items:center;position:relative}
+.heart{font-size:92px;color:#ff9abf;filter:drop-shadow(0 0 12px #ff4c9b);animation:pulse 1.8s infinite;cursor:pointer;user-select:none}
+@keyframes pulse{50%{transform:scale(1.12);filter:drop-shadow(0 0 24px #ff4c9b)}}
+#heartText{font-size:12px;color:#e8c8d7}
+.countdown{display:flex;justify-content:center;gap:9px;margin:18px 0}
+.time{border:1px solid #786342;border-radius:9px;padding:9px 8px;min-width:62px;text-align:center;background:#100d20}
+.time b{display:block;font-size:22px;color:#f6d99d;font-weight:normal}.time span{font:8px Arial;color:#b9adbd;letter-spacing:1px}
+textarea,input[type=text]{width:100%;background:#0b0917;border:1px solid #5e4e3d;border-radius:9px;color:white;padding:12px;font:13px Arial;outline:none}
+textarea{min-height:105px;resize:vertical}label{display:block;font:10px Arial;color:#d7bd88;letter-spacing:1px;margin:13px 0 7px}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.bubbles{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding:14px 0}
+.bubble{width:65px;height:65px;border-radius:50%;border:1px solid #c2a6d7;background:radial-gradient(circle at 30% 25%,#fff8,#a68bc733 42%,#4d397b55);box-shadow:0 0 18px #b28ad755;cursor:pointer;color:#fff;font-size:11px}
+.photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:12px}
+.photo{aspect-ratio:1/1;border:1px dashed #967b55;border-radius:10px;display:grid;place-items:center;overflow:hidden;color:#bcae9e;font:11px Arial;background:#0a0915}
+.photo img{width:100%;height:100%;object-fit:cover}
+.letter{background:#f0e4d0;color:#302438;border-radius:4px;padding:20px 17px;min-height:170px;box-shadow:0 5px 22px #0008}
+.letter p{color:#403244;text-align:left;font-size:14px}
+.note{background:#171329;border:1px solid #514363;border-radius:12px;padding:12px;margin:10px 0}
+audio{width:100%;margin-top:8px;height:34px}
+footer{text-align:center;color:#96899e;font:10px Arial,sans-serif;letter-spacing:1px;padding:20px 0}
+a{color:#f4d89a}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#f1d59b;color:#201426;border-radius:25px;padding:10px 16px;font:12px Arial;display:none;z-index:5;max-width:90%;text-align:center}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">a little universe made for two · 2027</div>
+  <h1>Ayaan <span>×</span> Manahil</h1>
+  <div class="sub">ONE LINK · A THOUSAND LITTLE MEMORIES</div>
+
+  <section class="card center">
+    <div class="kicker">01 · ruk ja, kal 12 baje</div>
+    <h2>Our little midnight moment ✨</h2>
+    <p>Ek naya saal, ek nayi kahani — aur kuch promises jo sirf hum dono ke hain.</p>
+    <div class="countdown" aria-live="polite">
+      <div class="time"><b id="days">00</b><span>DAYS</span></div>
+      <div class="time"><b id="hours">00</b><span>HOURS</span></div>
+      <div class="time"><b id="mins">00</b><span>MINUTES</span></div>
+      <div class="time"><b id="secs">00</b><span>SECONDS</span></div>
+    </div>
+    <p class="small" id="countLabel">Counting down to 1 January 2027 · 12:00 AM</p>
+  </section>
+
+  <section class="card center">
+    <div class="kicker">02 · secret 2027 link</div>
+    <h2>Trace the glowing heart</h2>
+    <p>Tap the heart and send a little love into our 2027.</p>
+    <div class="heartbox"><div class="heart" id="heart" role="button" tabindex="0" aria-label="Tap the heart">♡</div></div>
+    <div id="heartText">Ayaan + Manahil · always a team</div>
+    <div class="row"><button class="secondary" id="heartBtn">Make it glow ✦</button></div>
+  </section>
+
+  <section class="card">
+    <div class="kicker">03 · 2026 ka saara stress</div>
+    <h2>Ek tap mein halka karo 🫧</h2>
+    <p>Pop a bubble and leave one worry in the old year.</p>
+    <div class="bubbles" id="bubbles">
+      <button class="bubble">stress</button><button class="bubble">overthinking</button><button class="bubble">bad days</button><button class="bubble">doubts</button><button class="bubble">fear</button>
+    </div>
+    <p class="small" id="bubbleMsg">Tap any bubble to let it float away.</p>
+  </section>
+
+  <section class="card">
+    <div class="kicker">04 · tumhari cute photos</div>
+    <h2>Little moments, big memories</h2>
+    <p>Choose photos from your phone. They stay in this browser on this device.</p>
+    <label for="photos">ADD YOUR PHOTOS</label>
+    <input id="photos" type="file" accept="image/*" multiple style="width:100%;color:#cfc4d5;font:11px Arial">
+    <div class="photo-grid" id="photoGrid">
+      <div class="photo">Your photo 1</div><div class="photo">Your photo 2</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="kicker">05 · a letter for you</div>
+    <h2>Dear Ayaan,</h2>
+    <div class="letter">
+      <p id="letterText">As 2027 begins, I just want you to know how grateful I am for every laugh, every little conversation, and every moment that became a memory. May this year bring us more kindness, patience, growth, and reasons to smile. Whatever comes, let's keep choosing respect, honesty, and happiness.</p>
+      <p style="text-align:right;font-style:italic">— Manahil ♡</p>
+    </div>
+    <label for="customLetter">MAKE THIS LETTER YOURS</label>
+    <textarea id="customLetter" placeholder="Write your own message here..."></textarea>
+    <div class="row"><button id="saveLetter" class="secondary">Update letter</button></div>
+  </section>
+
+  <section class="card">
+    <div class="kicker">06 · 12 real voice notes</div>
+    <h2>A voice note for every little feeling 🎙️</h2>
+    <p>Record a message in your own voice. Your browser may ask for microphone permission.</p>
+    <div class="note">
+      <label>VOICE NOTE TITLE</label>
+      <input type="text" id="voiceTitle" placeholder="A message for Ayaan...">
+      <div class="row"><button id="recordBtn">● Start recording</button><button class="secondary" id="stopBtn" disabled>Stop</button></div>
+      <p class="small" id="recordStatus">Recording is supported in most modern browsers over HTTPS.</p>
+      <audio id="voicePlayback" controls hidden></audio>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="kicker">07 · best part? unka reply</div>
+    <h2>Leave a little reply 💌</h2>
+    <p>Ayaan, leave a message for Manahil. It will be saved on this device.</p>
+    <textarea id="replyText" placeholder="Write your reply here..."></textarea>
+    <div class="row"><button id="saveReply">Save our reply</button></div>
+    <div id="replyList"></div>
+  </section>
+
+  <section class="card center">
+    <div class="kicker">08 · our 2027 promises</div>
+    <h2>Small promises, meaningful year</h2>
+    <p>♡ Listen before assuming<br>♡ Speak with kindness<br>♡ Celebrate each other's growth<br>♡ Make time for the little things<br>♡ Keep trust and respect at the centre</p>
+    <div class="row"><button id="shareBtn">Share our secret link ↗</button></div>
+    <p class="small">To make this link available to each other, publish this HTML file on a website host and share its URL. Browser-saved photos, notes and replies do not automatically sync between devices.</p>
+  </section>
+  <footer>MADE WITH LOVE · AYAAN × MANAHIL · HELLO 2027 ✦</footer>
+</main>
+<div id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+function toast(msg){$('toast').textContent=msg;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2400)}
+// New Year countdown (local device time)
+function tick(){
+ const target=new Date(2027,0,1,0,0,0).getTime(),diff=target-Date.now();
+ if(diff<=0){['days','hours','mins','secs'].forEach(x=>$(x).textContent='00');$('countLabel').textContent='Happy New Year 2027, Ayaan & Manahil! ✨';return}
+ $('days').textContent=String(Math.floor(diff/86400000)).padStart(2,'0');
+ $('hours').textContent=String(Math.floor(diff%86400000/3600000)).padStart(2,'0');
+ $('mins').textContent=String(Math.floor(diff%3600000/60000)).padStart(2,'0');
+ $('secs').textContent=String(Math.floor(diff%60000/1000)).padStart(2,'0');
+}tick();setInterval(tick,1000);
+// Heart
+let heartCount=0;function glow(){heartCount++;$('heart').textContent=heartCount%2?'♥':'♡';$('heartText').textContent=['A little more love for our 2027.','You make ordinary moments memorable.','Ayaan + Manahil · one lovely team.'][heartCount%3]}
+$('heart').addEventListener('click',glow);$('heart').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();glow()}});$('heartBtn').onclick=glow;
+// Pop bubbles
+document.querySelectorAll('.bubble').forEach(b=>b.onclick=()=>{b.style.visibility='hidden';$('bubbleMsg').textContent='One less thing to carry into the new year. ✨';});
+// Photos
+$('photos').addEventListener('change',e=>{const files=[...e.target.files].slice(0,8);$('photoGrid').innerHTML='';files.forEach(f=>{const box=document.createElement('div');box.className='photo';const img=document.createElement('img');img.alt='Selected memory';img.src=URL.createObjectURL(f);box.appendChild(img);$('photoGrid').appendChild(box)})});
+// Letter
+$('saveLetter').onclick=()=>{const val=$('customLetter').value.trim();if(!val)return toast('Write your message first.');$('letterText').textContent=val;toast('Your letter has been updated.');};
+// Voice recorder
+let recorder,stream,chunks=[];
+$('recordBtn').onclick=async()=>{try{stream=await navigator.mediaDevices.getUserMedia({audio:true});chunks=[];recorder=new MediaRecorder(stream);recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};recorder.onstop=()=>{const blob=new Blob(chunks,{type:recorder.mimeType||'audio/webm'});$('voicePlayback').src=URL.createObjectURL(blob);$('voicePlayback').hidden=false;stream.getTracks().forEach(t=>t.stop());$('recordStatus').textContent='Recording ready — play it back above.'};recorder.start();$('recordBtn').disabled=true;$('stopBtn').disabled=false;$('recordStatus').textContent='Recording… speak naturally.'}catch(err){$('recordStatus').textContent='Microphone access was unavailable. Open this page over HTTPS and allow microphone access.'}};
+$('stopBtn').onclick=()=>{if(recorder&&recorder.state!=='inactive'){recorder.stop();$('recordBtn').disabled=false;$('stopBtn').disabled=true}};
+// Reply local save
+function showReplies(){const arr=JSON.parse(localStorage.getItem('ayaanManahilReplies')||'[]');$('replyList').innerHTML='';arr.slice().reverse().forEach(item=>{const d=document.createElement('div');d.className='note';const p=document.createElement('p');p.textContent=item;$('replyList').appendChild(d);d.appendChild(p)})}
+$('saveReply').onclick=()=>{const val=$('replyText').value.trim();if(!val)return toast('Write a little reply first.');const arr=JSON.parse(localStorage.getItem('ayaanManahilReplies')||'[]');arr.push(val);localStorage.setItem('ayaanManahilReplies',JSON.stringify(arr));$('replyText').value='';showReplies();toast('Reply saved on this device.');};showReplies();
+// Share
+$('shareBtn').onclick=async()=>{const data={title:'Ayaan × Manahil · Secret 2027',text:'A little universe made for two — Ayaan × Manahil',url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);toast('Link copied!')} }catch(e){if(e.name!=='AbortError')toast('Copy the website URL from your browser to share it.')}};
+</script>
+</body>
+</html>
